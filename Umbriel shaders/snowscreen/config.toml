@@ -1,0 +1,5 @@
+[include]
+files = ["shaders/community/screen/christmas-snow/effect.toml"]
+
+[effects]
+screen = "christmas.christmas-snow"

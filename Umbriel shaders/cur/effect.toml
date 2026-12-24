@@ -1,0 +1,4 @@
+[effects.preset."christmas.santa-cursor"]
+kind = "cursor"
+shader = "shader.glsl"
+radius = 36

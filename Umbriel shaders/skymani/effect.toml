@@ -1,0 +1,4 @@
+[effects.preset."santa-sleigh-magic"]
+kind = "animation"
+shader = "shader.glsl"
+palette = false

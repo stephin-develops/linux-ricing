@@ -1,0 +1,6 @@
+[effects.preset."christmas.fairy-lights"]
+kind = "border"
+shader = "shader.glsl"
+padding = 24
+speed = 1.0
+animated = true
